@@ -1,0 +1,164 @@
+{
+ "wide": true,
+ "headSize": 84,
+ "headMargin": 100,
+ "headWrap": true,
+ "wordSize": 44,
+ "wordPos": [
+  540,
+  1340
+ ],
+ "personDir": "спикер",
+ "fix": {
+  "европу": "Европу",
+  "европы": "Европы",
+  "европейском": "европейском",
+  "шенгена": "шенгена",
+  "еще": "ещё",
+  "все": "всё",
+  "идет": "идёт",
+  "твоем": "твоём",
+  "представим": "представь",
+  "плюс": "минус"
+ },
+ "heads": [
+  {
+   "from": 52.23,
+   "to": 54.8,
+   "y": 350,
+   "cta": true,
+   "html": "<span class=a>напиши нам</span><span class=sub>и подпишись</span>"
+  }
+ ],
+ "overlays": [
+  {
+   "from": 0.0,
+   "to": 2.77,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:74px;line-height:1.02'><span class=w>виза есть —</span><br><span class=y data-at=1.71>а не пускают?</span></div>"
+  },
+  {
+   "from": 2.87,
+   "to": 6.36,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>срок не закончился,</span><br><span class=y data-at=5.2>но разворачивают</span></div>"
+  },
+  {
+   "from": 6.47,
+   "to": 8.55,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>сейчас</span><br><span class=y data-at=6.84>объясню</span></div>"
+  },
+  {
+   "from": 8.62,
+   "to": 11.59,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>представь</span><br><span class=y data-at=9.09>клуб</span></div>"
+  },
+  {
+   "from": 11.67,
+   "to": 14.27,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:62px;line-height:1.05'><span class=w>входа</span><br><span class=y data-at=12.58>по браслету</span></div>"
+  },
+  {
+   "from": 15.9,
+   "to": 18.91,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>1</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>вышла покурить</span><br><span class=y data-at=18.12>−1 вход</span></div>"
+  },
+  {
+   "from": 18.97,
+   "to": 21.95,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>за шаурмой</span><br><span class=y data-at=20.75>−2 вход</span></div>"
+  },
+  {
+   "from": 22.0,
+   "to": 24.73,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>вечеринка идёт —</span><br><span class=y data-at=23.85>а тебя не пускают</span></div>"
+  },
+  {
+   "from": 24.8,
+   "to": 27.73,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>входы</span><br><span class=y data-at=27.09>закончились</span></div>"
+  },
+  {
+   "from": 27.82,
+   "to": 33.64,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/шенген.png'>"
+  },
+  {
+   "from": 27.82,
+   "to": 30.55,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:62px;line-height:1.02'><span class=w>на визе указано:</span><br><span class=y data-at=29.85>до какого числа</span></div>"
+  },
+  {
+   "from": 31.71,
+   "to": 33.64,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:66px;line-height:1.02'><span class=w>и сколько раз</span><br><span class=y data-at=32.04>можно въехать</span></div>"
+  },
+  {
+   "from": 33.71,
+   "to": 38.95,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/словения/флаг_ес.png'>"
+  },
+  {
+   "from": 33.71,
+   "to": 38.95,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>пересекла границу ЕС</span><br><span class=y data-at=37.93>= −1 вход</span></div>"
+  },
+  {
+   "from": 40.11,
+   "to": 47.82,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'>"
+  },
+  {
+   "from": 40.11,
+   "to": 42.73,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>пересадка</span><br><span class=y data-at=40.44>в Европе</span></div>"
+  },
+  {
+   "from": 42.77,
+   "to": 47.82,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>вышла из транзита</span><br><span class=y data-at=45.09>= −1 вход</span></div>"
+  },
+  {
+   "from": 47.89,
+   "to": 51.82,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:64px;line-height:1.02'><span class=w>сначала маршрут —</span><br><span class=y data-at=48.76>потом виза</span></div>"
+  }
+ ]
+}
