@@ -71,14 +71,14 @@
    "to": 18.91,
    "anim": "pop",
    "behind": true,
-   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>1</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>вышла покурить</span><br><span class=y data-at=18.12>−1 вход</span></div>"
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>1</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>вышла покурить</span><br><span class=y data-at=18.12>–1 вход</span></div>"
   },
   {
    "from": 18.97,
    "to": 21.95,
    "anim": "pop",
    "behind": true,
-   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>за шаурмой</span><br><span class=y data-at=20.75>−2 вход</span></div>"
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>за шаурмой</span><br><span class=y data-at=20.75>–2 вход</span></div>"
   },
   {
    "from": 22.0,
@@ -129,7 +129,7 @@
    "to": 38.95,
    "anim": "blur",
    "behind": false,
-   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>пересекла границу ЕС</span><br><span class=y data-at=37.93>= −1 вход</span></div>"
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>пересекла границу ЕС</span><br><span class=y data-at=37.93>= –1 вход</span></div>"
   },
   {
    "from": 40.11,
@@ -151,14 +151,14 @@
    "to": 47.82,
    "anim": "blur",
    "behind": false,
-   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>вышла из транзита</span><br><span class=y data-at=45.09>= −1 вход</span></div>"
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>вышла из транзита</span><br><span class=y data-at=45.09>= –1 вход</span></div>"
   },
   {
    "from": 47.89,
    "to": 51.82,
    "anim": "blur",
    "behind": true,
-   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:64px;line-height:1.02'><span class=w>сначала маршрут —</span><br><span class=y data-at=48.76>потом виза</span></div>"
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:64px;line-height:1.02'><span class=w>сначала маршрут,</span><br><span class=y data-at=48.76>потом виза</span></div>"
   }
  ]
 }
