@@ -31,7 +31,7 @@
    "anim": "kb",
    "fade": 0,
    "fadeOut": 0.5,
-   "html": "<img class=full src='file:///home/user/reels/картинки/словения/флаг_ес.png'>"
+   "html": "<img class=full src='file:///home/user/reels/картинки/словения/флаг_ес.png'><div class=grad style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
   },
   {
    "from": 0.15,
@@ -60,7 +60,7 @@
    "anim": "kb",
    "fade": 0.5,
    "fadeOut": 0.5,
-   "html": "<img class=full src='file:///home/user/reels/картинки/словения/отказ.png'>"
+   "html": "<img class=full src='file:///home/user/reels/картинки/словения/отказ.png'><div class=grad style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
   },
   {
    "from": 9.89,
@@ -168,15 +168,15 @@
   },
   {
    "from": 60.19,
-   "to": 58.22,
+   "to": 64.041,
    "anim": "kb",
    "fade": 0.5,
    "fadeOut": 0.5,
-   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'>"
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'><div class=grad style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
   },
   {
    "from": 60.19,
-   "to": 58.22,
+   "to": 64.041,
    "anim": "blur",
    "behind": false,
    "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>не знаешь, с чего начать?</span><br><span class=y data-at=61.57>напиши нам</span></div>"
