@@ -1,0 +1,185 @@
+{
+ "wide": true,
+ "headSize": 84,
+ "headMargin": 100,
+ "headWrap": true,
+ "wordSize": 44,
+ "wordPos": [
+  540,
+  1340
+ ],
+ "personDir": "спикер",
+ "fix": {
+  "европу": "Европу",
+  "ес": "ЕС",
+  "разберемся": "разберёмся",
+  "жестче": "жёстче",
+  "еще": "ещё",
+  "договоренность": "договорённость",
+  "все": "всё",
+  "поддаваться": "подаваться",
+  "четко": "чётко",
+  "кричит": "кричат",
+  "третьего": "3",
+  "десятилетний": "10-летний"
+ },
+ "heads": [],
+ "overlays": [
+  {
+   "from": 0.0,
+   "to": 3.36,
+   "anim": "kb",
+   "fade": 0,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/словения/флаг_ес.png'>"
+  },
+  {
+   "from": 0.15,
+   "to": 3.36,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>европу</span><br><span class=y data-at=0.55>закрывают?</span></div>"
+  },
+  {
+   "from": 3.38,
+   "to": 7.14,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>туристических виз</span><br><span class=y data-at=5.38>больше не будет?</span></div>"
+  },
+  {
+   "from": 7.2,
+   "to": 9.82,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>разберёмся</span><br><span class=y data-at=8.11>без паники</span></div>"
+  },
+  {
+   "from": 9.89,
+   "to": 18.14,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/словения/отказ.png'>"
+  },
+  {
+   "from": 9.89,
+   "to": 12.18,
+   "anim": "pop",
+   "html": "<div class=num style='left:60px;top:290px;font-size:330px;letter-spacing:-12px'>3</div><div class=lbl style='left:340px;top:360px;font-size:58px;line-height:1.05'>декабря<br><span class=y data-at=10.55>министры ЕС</span></div>"
+  },
+  {
+   "from": 12.25,
+   "to": 14.64,
+   "anim": "pop",
+   "behind": false,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>1</div><div class=lbl style='left:330px;top:370px;font-size:54px;line-height:1.05'><span class=w>меньше</span><br><span class=y data-at=13.16>туристических виз</span></div>"
+  },
+  {
+   "from": 14.69,
+   "to": 15.95,
+   "anim": "pop",
+   "behind": false,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:60px;line-height:1.05'><span class=w>жёстче</span><br><span class=y data-at=15.05>проверки</span></div>"
+  },
+  {
+   "from": 16.0,
+   "to": 18.14,
+   "anim": "pop",
+   "behind": false,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>3</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>паспорта</span><br><span class=y data-at=17.45>без биометрии</span></div>"
+  },
+  {
+   "from": 18.36,
+   "to": 22.0,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>сложнее —</span><br><span class=y data-at=21.6>да</span></div>"
+  },
+  {
+   "from": 22.76,
+   "to": 25.59,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:66px;line-height:1.02'><span class=w>чего не говорят</span><br><span class=y data-at=24.18>в заголовках</span></div>"
+  },
+  {
+   "from": 25.64,
+   "to": 28.55,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:64px;line-height:1.02'><span class=w>это не закон —</span><br><span class=y data-at=26.84>а договорённость</span></div>"
+  },
+  {
+   "from": 28.58,
+   "to": 30.14,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>квот</span><br><span class=y data-at=29.02>пока нет</span></div>"
+  },
+  {
+   "from": 30.18,
+   "to": 34.86,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>решает</span><br><span class=y data-at=32.87>каждая страна</span></div>"
+  },
+  {
+   "from": 34.92,
+   "to": 37.23,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:70px;line-height:1.02'><span class=w>полного запрета</span><br><span class=y data-at=36.99>нет</span></div>"
+  },
+  {
+   "from": 37.28,
+   "to": 40.09,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>как повысить</span><br><span class=y data-at=39.35>шансы?</span></div>"
+  },
+  {
+   "from": 40.15,
+   "to": 42.64,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>1</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>загранпаспорт</span><br><span class=y data-at=41.68>с биометрией</span></div>"
+  },
+  {
+   "from": 42.7,
+   "to": 48.41,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:60px;line-height:1.05'><span class=w>подавайся</span><br><span class=y data-at=44.19>заранее</span></div>"
+  },
+  {
+   "from": 48.45,
+   "to": 51.68,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:70px;line-height:1.02'><span class=w>каждая мелочь</span><br><span class=y data-at=49.5>решает</span></div>"
+  },
+  {
+   "from": 51.72,
+   "to": 58.09,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:70px;line-height:1.02'><span class=w>не верь</span><br><span class=y data-at=52.7>каждой новости</span></div>"
+  },
+  {
+   "from": 60.19,
+   "to": 58.22,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'>"
+  },
+  {
+   "from": 60.19,
+   "to": 58.22,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>не знаешь, с чего начать?</span><br><span class=y data-at=61.57>напиши нам</span></div>"
+  }
+ ]
+}
