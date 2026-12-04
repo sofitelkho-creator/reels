@@ -26,18 +26,10 @@
  "heads": [],
  "overlays": [
   {
-   "from": 0.0,
-   "to": 3.36,
-   "anim": "kb",
-   "fade": 0,
-   "fadeOut": 0.5,
-   "html": "<img class=full src='file:///home/user/reels/картинки/словения/флаг_ес.png'><div class=grad style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
-  },
-  {
    "from": 0.15,
    "to": 3.36,
    "anim": "blur",
-   "behind": false,
+   "behind": true,
    "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>европу</span><br><span class=y data-at=0.55>закрывают?</span></div>"
   },
   {
