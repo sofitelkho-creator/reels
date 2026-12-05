@@ -1,0 +1,175 @@
+{
+ "wide": true,
+ "headSize": 84,
+ "headMargin": 100,
+ "headWrap": true,
+ "wordSize": 44,
+ "wordPos": [
+  540,
+  1340
+ ],
+ "personDir": "спикер",
+ "fix": {
+  "магент": "агенту",
+  "агентом": "агентам",
+  "ип": "ИП",
+  "все": "всё",
+  "живем": "живём",
+  "подаешься": "подаёшься",
+  "четко": "чётко",
+  "свое": "своё",
+  "дает": "даёт",
+  "обновленные": "обновлённые",
+  "знаю": "знают",
+  "косяч": "косяк",
+  "подписать": "подписаться",
+  "пятнадцати": "15",
+  "джипяти": "GPT"
+ },
+ "heads": [],
+ "overlays": [
+  {
+   "from": 0.04,
+   "to": 2.23,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:72px;line-height:1.02'><span class=w>зачем нужен</span><br><span class=y data-at=1.45>визовый агент?</span></div>"
+  },
+  {
+   "from": 2.25,
+   "to": 6.32,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>всё же есть</span><br><span class=y data-at=5.38>на сайте консульства</span></div>"
+  },
+  {
+   "from": 6.36,
+   "to": 11.36,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:70px;line-height:1.02'><span class=w>податься самой —</span><br><span class=y data-at=7.78>можно</span></div>"
+  },
+  {
+   "from": 11.42,
+   "to": 15.77,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>но если</span><br><span class=y data-at=13.2>в первый раз</span></div>"
+  },
+  {
+   "from": 15.82,
+   "to": 19.09,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:66px;line-height:1.02'><span class=w>правила меняются</span><br><span class=y data-at=17.6>каждый день</span></div>"
+  },
+  {
+   "from": 23.75,
+   "to": 28.55,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:62px;line-height:1.02'><span class=w>некоторые страны</span><br><span class=y data-at=25.09>не принимают</span></div>"
+  },
+  {
+   "from": 28.59,
+   "to": 30.86,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>за что</span><br><span class=y data-at=29.79>ты платишь?</span></div>"
+  },
+  {
+   "from": 30.92,
+   "to": 38.09,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>1</div><div class=lbl style='left:330px;top:370px;font-size:52px;line-height:1.05'><span class=w>не сидеть ночами</span><br><span class=y data-at=32.55>на форумах</span></div>"
+  },
+  {
+   "from": 38.12,
+   "to": 42.5,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/шенген.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 38.12,
+   "to": 42.5,
+   "anim": "pop",
+   "behind": false,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>2</div><div class=lbl style='left:330px;top:370px;font-size:54px;line-height:1.05'><span class=w>подскажут,</span><br><span class=y data-at=40.01>куда подаваться</span></div>"
+  },
+  {
+   "from": 42.55,
+   "to": 49.05,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/словения/отказ.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 42.55,
+   "to": 49.05,
+   "anim": "pop",
+   "behind": false,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>3</div><div class=lbl style='left:330px;top:370px;font-size:56px;line-height:1.05'><span class=w>проверят</span><br><span class=y data-at=48.37>где ошибаются</span></div>"
+  },
+  {
+   "from": 49.14,
+   "to": 54.77,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:70px;top:300px;font-size:330px;letter-spacing:-10px'>4</div><div class=lbl style='left:330px;top:370px;font-size:58px;line-height:1.05'><span class=w>есть кому</span><br><span class=y data-at=51.61>написать</span></div>"
+  },
+  {
+   "from": 54.81,
+   "to": 59.55,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:60px;line-height:1.02'><span class=w>ChatGPT</span><br><span class=y data-at=55.94>не знает новых правил</span></div>"
+  },
+  {
+   "from": 59.61,
+   "to": 62.55,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:70px;line-height:1.02'><span class=w>визу даёт</span><br><span class=y data-at=61.86>консульство</span></div>"
+  },
+  {
+   "from": 62.59,
+   "to": 68.14,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:0;right:0;text-align:center;top:280px;font-size:240px;letter-spacing:-8px'>100%</div><div class=lbl style='left:0;right:0;text-align:center;top:500px;font-size:56px'><span class=w data-at=64.74>гарантия?</span><br><span class=y data-at=67.79>это скам</span></div>"
+  },
+  {
+   "from": 68.23,
+   "to": 74.36,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>нормальный агент —</span><br><span class=y data-at=72.74>всё чётко для консула</span></div>"
+  },
+  {
+   "from": 74.41,
+   "to": 79.45,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:66px;line-height:1.02'><span class=w>платишь за время</span><br><span class=y data-at=77.21>и нервы</span></div>"
+  },
+  {
+   "from": 79.5,
+   "to": 84.97,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 79.5,
+   "to": 84.97,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:66px;line-height:1.02'><span class=w>повысь шансы —</span><br><span class=y data-at=81.86>напиши нам</span></div>"
+  }
+ ]
+}
