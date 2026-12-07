@@ -672,7 +672,7 @@
    "anim": "kb",
    "fade": 0.5,
    "fadeOut": 0.5,
-   "html": "<img class=full src='file:///home/user/reels/картинки/европа/мем_самолёт.png' style='filter:blur(30px) brightness(.6)'><img src='file:///home/user/reels/картинки/европа/мем_самолёт.png' style='position:absolute;left:0;top:420px;width:1080px'>"
+   "html": "<img class=full src='file:///home/user/reels/картинки/европа/мем_самолёт.png' style='filter:blur(30px) brightness(.6)'><img src='file:///home/user/reels/картинки/европа/мем_самолёт.png' style='position:absolute;left:110px;top:250px;width:860px;border-radius:24px'>"
   },
   {
    "from": 6.51,
