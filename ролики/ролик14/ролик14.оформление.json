@@ -102,7 +102,7 @@
    "to": 18.45,
    "anim": "blur",
    "behind": false,
-   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:78px;line-height:.9;letter-spacing:-4px'><span class=w>мультивизы на 1–5 лет</span><br><span class=y data-at=15.85>почти не дают</span></div>"
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:78px;line-height:.9;letter-spacing:-4px'><span class=w>мультивизы на&nbsp;1–5&nbsp;лет</span><br><span class=y data-at=15.85>почти не дают</span></div>"
   },
   {
    "from": 18.51,
