@@ -1,0 +1,165 @@
+{
+ "wide": true,
+ "headSize": 84,
+ "headMargin": 100,
+ "headWrap": true,
+ "wordSize": 44,
+ "wordPos": [
+  540,
+  1340
+ ],
+ "personDir": "спикер",
+ "fix": {
+  "польша": "Польша",
+  "прибалтика": "Прибалтика",
+  "финляндия": "Финляндия",
+  "испания": "Испания",
+  "франция": "Франция",
+  "греция": "Греция",
+  "венгрия": "Венгрия",
+  "италия": "Италия",
+  "еще": "ещё",
+  "распространенных": "распространённых",
+  "разберем": "разберём",
+  "скрывать": "скрывать",
+  "не": "не"
+ },
+ "fixSeq": [
+  [
+   [
+    "две",
+    "тысячи",
+    "двадцать",
+    "шестого"
+   ],
+   "2026"
+  ],
+  [
+   [
+    "на",
+    "не",
+    "на",
+    "год"
+   ],
+   "на год"
+  ]
+ ],
+ "heads": [],
+ "overlays": [
+  {
+   "from": 0.04,
+   "to": 1.64,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:64px;line-height:1.02'><span class=w>русским</span><br><span class=y data-at=0.62>нигде не дают визы?</span></div>"
+  },
+  {
+   "from": 1.67,
+   "to": 4.86,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>самый частый</span><br><span class=y data-at=4.65>миф</span></div>"
+  },
+  {
+   "from": 4.91,
+   "to": 6.45,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/европа/мем_самолёт.png'>"
+  },
+  {
+   "from": 6.51,
+   "to": 8.62,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:70px;line-height:1.02'><span class=w>стало сложнее —</span><br><span class=y data-at=7.53>да</span></div>"
+  },
+  {
+   "from": 8.65,
+   "to": 11.5,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:62px;line-height:1.02'><span class=w>некоторые страны</span><br><span class=y data-at=9.85>перестали</span></div>"
+  },
+  {
+   "from": 11.53,
+   "to": 13.18,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:58px;line-height:1.02'><span class=w>Польша, Прибалтика,</span><br><span class=y data-at=12.69>Финляндия</span></div>"
+  },
+  {
+   "from": 13.2,
+   "to": 18.45,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/европа/шенген2.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 13.2,
+   "to": 18.45,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:56px;line-height:1.02'><span class=w>мультивизы на 1–5 лет</span><br><span class=y data-at=15.85>почти не дают</span></div>"
+  },
+  {
+   "from": 18.51,
+   "to": 20.09,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>но визы</span><br><span class=y data-at=19.56>ещё дают</span></div>"
+  },
+  {
+   "from": 20.11,
+   "to": 24.44,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/европа/коллаж.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 20.11,
+   "to": 24.44,
+   "anim": "blur",
+   "html": "<div class=lbl style='left:0;right:0;text-align:center;top:560px;font-size:96px;line-height:1.08;-webkit-text-stroke:6px rgba(0,0,0,.6);paint-order:stroke fill'><span data-at=20.58 class=y>испания</span><br><span data-at=20.98 class=w>франция</span><br><span data-at=21.38 class=y>греция</span><br><span data-at=21.78 class=w>венгрия</span><br><span data-at=22.22 class=y>италия</span></div>"
+  },
+  {
+   "from": 24.47,
+   "to": 29.45,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:58px;line-height:1.02'><span class=w>2026: виз выдали</span><br><span class=y data-at=27.96>больше, чем в 2025</span></div>"
+  },
+  {
+   "from": 30.29,
+   "to": 31.55,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:64px;line-height:1.02'><span class=w>«нигде не дают» —</span><br><span class=y data-at=31.38>миф</span></div>"
+  },
+  {
+   "from": 31.6,
+   "to": 34.59,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:58px;line-height:1.02'><span class=w>дают — но надо знать</span><br><span class=y data-at=33.6>как и куда</span></div>"
+  },
+  {
+   "from": 34.65,
+   "to": 38.37,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 34.65,
+   "to": 38.37,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:80px;right:80px;text-align:center;top:350px;font-size:80px;line-height:1.02'><span class=w>первая виза?</span><br><span class=y data-at=36.47>напиши нам</span></div>"
+  }
+ ]
+}
