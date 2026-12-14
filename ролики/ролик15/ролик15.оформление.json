@@ -1,0 +1,176 @@
+{
+ "wide": true,
+ "headSize": 84,
+ "headMargin": 100,
+ "headWrap": true,
+ "wordSize": 38,
+ "wordPos": [
+  540,
+  1340
+ ],
+ "personDir": "спикер",
+ "fix": {
+  "сша": "США",
+  "британия": "Британия",
+  "канада": "Канада",
+  "шенген": "шенген",
+  "еще": "ещё",
+  "растет": "растёт",
+  "вернешься": "вернёшься",
+  "все": "все",
+  "ее": "её",
+  "откатал": "откатала",
+  "ездил": "ездила",
+  "откатывал": "откатывала",
+  "возвращался": "возвращалась",
+  "нарушал": "нарушала",
+  "собранный": "собранные",
+  "документ": "документы"
+ },
+ "heads": [],
+ "overlays": [
+  {
+   "from": 0.0,
+   "to": 1.86,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:104px;line-height:.9;letter-spacing:-4px'><span class=w>визовая</span><br><span class=y data-at=0.36>история</span></div>"
+  },
+  {
+   "from": 1.93,
+   "to": 5.36,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:110px;line-height:.9;letter-spacing:-4px'><span class=w>ипотеку</span><br><span class=y data-at=3.31>не дадут</span></div>"
+  },
+  {
+   "from": 5.42,
+   "to": 9.73,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:104px;line-height:.9;letter-spacing:-4px'><span class=w>банк тебя</span><br><span class=y data-at=6.15>не знает</span></div>"
+  },
+  {
+   "from": 9.78,
+   "to": 11.04,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:100px;line-height:.9;letter-spacing:-4px'><span class=w>с визами —</span><br><span class=y data-at=10.5>так же</span></div>"
+  },
+  {
+   "from": 11.17,
+   "to": 15.72,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:72px;line-height:.9;letter-spacing:-4px'><span class=w>визовая история =</span><br><span class=y data-at=14.63>кредитная</span></div>"
+  },
+  {
+   "from": 15.75,
+   "to": 21.13,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/европа/шенген2.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 15.75,
+   "to": 21.13,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:66px;line-height:.9;letter-spacing:-4px'><span class=w>вернулась вовремя,</span><br><span class=y data-at=19.35>ничего не нарушила</span></div>"
+  },
+  {
+   "from": 21.17,
+   "to": 24.99,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:76px;line-height:.9;letter-spacing:-4px'><span class=w>консул:</span><br><span class=y data-at=22.01>«нормальный человек»</span></div>"
+  },
+  {
+   "from": 25.03,
+   "to": 26.49,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:104px;line-height:.9;letter-spacing:-4px'><span class=w>доверие</span><br><span class=y data-at=25.83>растёт</span></div>"
+  },
+  {
+   "from": 26.52,
+   "to": 28.9,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:76px;line-height:.9;letter-spacing:-4px'><span class=w>пустой паспорт —</span><br><span class=y data-at=27.65>не отказ</span></div>"
+  },
+  {
+   "from": 28.95,
+   "to": 33.58,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:84px;line-height:.9;letter-spacing:-4px'><span class=w>но докажи,</span><br><span class=y data-at=32.01>что вернёшься</span></div>"
+  },
+  {
+   "from": 33.65,
+   "to": 35.9,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:104px;line-height:.9;letter-spacing:-4px'><span class=w>набирай</span><br><span class=y data-at=35.46>постепенно</span></div>"
+  },
+  {
+   "from": 35.94,
+   "to": 37.49,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:60px;top:290px;font-size:360px;letter-spacing:-12px'>1</div><div class=lbl style='left:330px;top:350px;font-size:60px;line-height:.95;letter-spacing:-2px'><span class=w>поездка</span><br><span class=y data-at=37.03>попроще</span></div>"
+  },
+  {
+   "from": 37.54,
+   "to": 38.35,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:60px;top:290px;font-size:360px;letter-spacing:-12px'>2</div><div class=lbl style='left:330px;top:350px;font-size:60px;line-height:.95;letter-spacing:-2px'><span class=w>шенген</span><br><span class=y data-at=37.83></span></div>"
+  },
+  {
+   "from": 38.37,
+   "to": 40.54,
+   "anim": "pop",
+   "behind": true,
+   "html": "<div class=num style='left:60px;top:290px;font-size:360px;letter-spacing:-12px'>3</div><div class=lbl style='left:330px;top:350px;font-size:54px;line-height:.95;letter-spacing:-2px'><span class=w>США, Британия,</span><br><span class=y data-at=39.61>Канада</span></div>"
+  },
+  {
+   "from": 40.55,
+   "to": 43.04,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/сша/аэропорт.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 40.55,
+   "to": 43.04,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:78px;line-height:.9;letter-spacing:-4px'><span class=w>в США можно</span><br><span class=y data-at=41.14>и без шенгена</span></div>"
+  },
+  {
+   "from": 43.06,
+   "to": 47.31,
+   "anim": "blur",
+   "behind": true,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:70px;line-height:.9;letter-spacing:-4px'><span class=w>история просто</span><br><span class=y data-at=46.59>выглядит лучше</span></div>"
+  },
+  {
+   "from": 47.35,
+   "to": 50.8,
+   "anim": "kb",
+   "fade": 0.5,
+   "fadeOut": 0.5,
+   "html": "<img class=full src='file:///home/user/reels/картинки/дубай/самолёт.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
+  },
+  {
+   "from": 47.35,
+   "to": 50.8,
+   "anim": "blur",
+   "behind": false,
+   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:96px;line-height:.9;letter-spacing:-4px'><span class=w>нужна виза?</span><br><span class=y data-at=47.35>напиши нам</span></div>"
+  }
+ ]
+}
