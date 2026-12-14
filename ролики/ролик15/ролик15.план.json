@@ -986,40 +986,11 @@
    "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:100px;line-height:.9;letter-spacing:-4px'><span class=w>с визами —</span><br><span class=y data-at=10.5>так же</span></div>"
   },
   {
-   "from": 11.17,
-   "to": 15.72,
+   "from": 15.75,
+   "to": 21.13,
    "anim": "blur",
    "behind": true,
-   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:72px;line-height:.9;letter-spacing:-4px'><span class=w>визовая история =</span><br><span class=y data-at=14.63>кредитная</span></div>"
-  },
-  {
-   "from": 15.75,
-   "to": 21.13,
-   "anim": "kb",
-   "fade": 0.5,
-   "fadeOut": 0.5,
-   "html": "<img class=full src='file:///home/user/reels/картинки/европа/шенген2.png'><div style='position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,0))'></div>"
-  },
-  {
-   "from": 15.75,
-   "to": 21.13,
-   "anim": "blur",
-   "behind": false,
    "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:66px;line-height:.9;letter-spacing:-4px'><span class=w>вернулась вовремя,</span><br><span class=y data-at=19.35>ничего не нарушила</span></div>"
-  },
-  {
-   "from": 21.17,
-   "to": 24.99,
-   "anim": "blur",
-   "behind": true,
-   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:76px;line-height:.9;letter-spacing:-4px'><span class=w>консул:</span><br><span class=y data-at=22.01>«нормальный человек»</span></div>"
-  },
-  {
-   "from": 25.03,
-   "to": 26.49,
-   "anim": "blur",
-   "behind": true,
-   "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:104px;line-height:.9;letter-spacing:-4px'><span class=w>доверие</span><br><span class=y data-at=25.83>растёт</span></div>"
   },
   {
    "from": 26.52,
@@ -1041,27 +1012,6 @@
    "anim": "blur",
    "behind": true,
    "html": "<div class=lbl style='left:40px;right:40px;text-align:center;top:330px;font-size:104px;line-height:.9;letter-spacing:-4px'><span class=w>набирай</span><br><span class=y data-at=35.46>постепенно</span></div>"
-  },
-  {
-   "from": 35.94,
-   "to": 37.49,
-   "anim": "pop",
-   "behind": true,
-   "html": "<div class=num style='left:60px;top:290px;font-size:360px;letter-spacing:-12px'>1</div><div class=lbl style='left:330px;top:350px;font-size:60px;line-height:.95;letter-spacing:-2px'><span class=w>поездка</span><br><span class=y data-at=37.03>попроще</span></div>"
-  },
-  {
-   "from": 37.54,
-   "to": 38.35,
-   "anim": "pop",
-   "behind": true,
-   "html": "<div class=num style='left:60px;top:290px;font-size:360px;letter-spacing:-12px'>2</div><div class=lbl style='left:330px;top:350px;font-size:60px;line-height:.95;letter-spacing:-2px'><span class=w>шенген</span><br><span class=y data-at=37.83></span></div>"
-  },
-  {
-   "from": 38.37,
-   "to": 40.54,
-   "anim": "pop",
-   "behind": true,
-   "html": "<div class=num style='left:60px;top:290px;font-size:360px;letter-spacing:-12px'>3</div><div class=lbl style='left:330px;top:350px;font-size:54px;line-height:.95;letter-spacing:-2px'><span class=w>США, Британия,</span><br><span class=y data-at=39.61>Канада</span></div>"
   },
   {
    "from": 40.55,
