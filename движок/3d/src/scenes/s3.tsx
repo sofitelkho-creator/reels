@@ -21,7 +21,7 @@ const Step: React.FC<{i: number; t: number; label: string}> = ({i, t, label}) =>
       </RoundedBox>
       <mesh position={[0, h / 2 + 0.005, 0]}><boxGeometry args={[1.39, 0.04, 1.51]} /><meshStandardMaterial color={Y} emissive={Y} emissiveIntensity={0.3} /></mesh>
       <Text font={FONT} fontSize={0.62} color={i === 2 ? '#111' : Y} position={[0, 0, 0.82]} anchorX="center" anchorY="middle">{String(i + 1)}</Text>
-      <Text font={FONT} fontSize={0.17} maxWidth={1.5} color="#fff" position={[0, h / 2 + (i === 2 ? 1.85 : 0.98), 0]} anchorX="center" anchorY="middle" textAlign="center" fillOpacity={k} outlineWidth={0.012} outlineColor="#000">{label}</Text>
+      <Text font={FONT} fontSize={0.17} maxWidth={1.5} color="#fff" position={[0, h / 2 + 0.98, 0]} anchorX="center" anchorY="middle" textAlign="center" fillOpacity={k} outlineWidth={0.012} outlineColor="#000">{label}</Text>
     </group>
   );
 };
@@ -60,7 +60,6 @@ export const S3: React.FC = () => {
       <Line t={0.0} y={3.9} text="НАБИРАЙ" />
       <Line t={0.0} y={3.35} text="ПОСТЕПЕННО" color={Y} />
       {STEPS.map((st, i) => <Step key={i} i={i} t={st.t} label={st.label} />)}
-      <Flag t={3.5} tex={tex} />
       <group position={[-1.5 + lvl * 1.5, -2.6 + 0.9 * (Math.floor(lvl) + 1) + (lvl % 1) * 0.9 + 0.42 + jump, 0.3]} rotation={[0.1, 0.4, 0]} visible={s > 1.15}>
         <RoundedBox args={[0.42, 0.6, 0.07]} radius={0.03}><meshStandardMaterial color="#5a1420" /></RoundedBox>
       </group>
